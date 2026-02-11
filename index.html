@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suises Cafe</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#" onclick="toggleCart()">Cart</a></li>
+</ul>
+</nav>
+
+<header>
+<h1>Suises Cafe</h1>
+<p>Premium Coffee & Bakery</p>
+</header>
+
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="menu-item">
+<img src="images/espresso.jpg">
+<h3>Espresso - ₹249</h3>
+<button onclick="addToCart('Espresso',249)">Add to Cart</button>
+</div>
+
+<div class="menu-item">
+<img src="images/cappuccino.jpg">
+<h3>Cappuccino - ₹299</h3>
+<button onclick="addToCart('Cappuccino',299)">Add to Cart</button>
+</div>
+
+<div class="menu-item">
+<img src="images/croissant.jpg">
+<h3>Croissant - ₹149</h3>
+<button onclick="addToCart('Croissant',149)">Add to Cart</button>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Phone: +91 9876543210</p>
+</section>
+
+<div id="cart">
+<h2>Your Cart</h2>
+<ul id="cart-items"></ul>
+<h3>Total: ₹<span id="total">0</span></h3>
+</div>
+
+<footer>
+<p>© 2026 Suises Cafe. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
